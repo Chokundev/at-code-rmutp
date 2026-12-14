@@ -1,0 +1,3 @@
+# Never serve repository internals, includes, SQL or tests.
+RedirectMatch 404 "/(\.git[^/]*|database|tests|inc)(/|$)"
+Options -Indexes
